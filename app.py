@@ -82,7 +82,6 @@ def telegram_send(text):
     r=requests.post(url, json={
         "chat_id": CHANNEL,
         "text": text,
-        "parse_mode": "Markdown",
         "disable_web_page_preview": False
     }, timeout=20)
     r.raise_for_status()
