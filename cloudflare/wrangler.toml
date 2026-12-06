@@ -2,12 +2,9 @@ name = "telegram-news-publisher"
 main = "src/index.js"
 compatibility_date = "2026-12-06"
 
-# Create this namespace first:
-# npx wrangler kv namespace create NEWS_KV
-# Then replace the placeholder below with the returned namespace ID.
 [[kv_namespaces]]
 binding = "NEWS_KV"
-id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+id = "fc2d5097077044dbb4c3ed365ab37ae4"
 
 [triggers]
 crons = ["0 * * * *"]
