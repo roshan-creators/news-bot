@@ -1,0 +1,18 @@
+name = "telegram-news-publisher"
+main = "src/index.js"
+compatibility_date = "2026-12-06"
+
+# Create this namespace first:
+# npx wrangler kv namespace create NEWS_KV
+# Then replace the placeholder below with the returned namespace ID.
+[[kv_namespaces]]
+binding = "NEWS_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[triggers]
+crons = ["0 * * * *"]
+
+[vars]
+# Comma-separated RSS feed URLs. Add your feeds before deployment.
+RSS_FEEDS = ""
+MAX_ARTICLES_PER_RUN = "3"
