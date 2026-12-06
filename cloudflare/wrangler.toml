@@ -10,6 +10,6 @@ id = "fc2d5097077044dbb4c3ed365ab37ae4"
 crons = ["0 * * * *"]
 
 [vars]
-# Comma-separated RSS feed URLs. Add your feeds before deployment.
-RSS_FEEDS = ""
+TELEGRAM_CHANNEL_ID = "@Cat2026_material_readings"
+RSS_FEEDS = "https://feeds.bbci.co.uk/news/rss.xml,https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml,https://aeon.co/feed.rss,https://www.business-standard.com/rss/latest-news.xml,https://www.smithsonianmag.com/rss/latest_articles/,https://yaleglobal.yale.edu/rss.xml,https://www.economist.com/latest/rss.xml,https://www.theguardian.com/world/rss,https://www.aljazeera.com/xml/rss/all.xml,https://rss.dw.com/rdf/rss-en-world,https://feeds.npr.org/1001/rss.xml,https://techcrunch.com/feed/,https://feeds.arstechnica.com/arstechnica/index,https://www.theverge.com/rss/index.xml,https://www.wired.com/feed/rss,https://www.nature.com/nature.rss,https://www.sciencedaily.com/rss/all.xml,https://phys.org/rss-feed/,https://www.scientificamerican.com/feed/"
 MAX_ARTICLES_PER_RUN = "3"
